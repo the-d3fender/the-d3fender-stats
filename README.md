@@ -1,3 +1,10 @@
+<!-- dashboard-banner:start (kept up to date by the builds) -->
+<p align="center">
+  <a href="https://the-d3fender.github.io/the-d3fender-stats/"><img src="https://the-d3fender.github.io/the-d3fender-stats/banner.svg" alt="Open the dashboard" width="640"></a><br>
+  <a href="https://the-d3fender.github.io/the-d3fender-stats/"><b>https://the-d3fender.github.io/the-d3fender-stats/</b></a>
+</p>
+<!-- dashboard-banner:end -->
+
 # My dashboard
 
 A **GitHub dashboard** built by [Dashboard-maker](https://github.com/SalimMc/Dashboard-maker): a static site, hosted for free on
