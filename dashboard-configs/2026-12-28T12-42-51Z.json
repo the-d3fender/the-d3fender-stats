@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "user",
+    "login": "the-d3fender"
+  },
+  "settings": {
+    "timezone": "America/Cancun",
+    "period": "month",
+    "clock": "12h",
+    "buddies": [
+      "Rhino-Cybersecurity-Consulting",
+      "owasp-oasis"
+    ]
+  }
+}
