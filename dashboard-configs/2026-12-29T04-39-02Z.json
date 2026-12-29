@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "target": {
+    "kind": "user",
+    "login": "the-d3fender"
+  },
+  "settings": {
+    "title": "The D3fender",
+    "timezone": "America/Cancun",
+    "period": "month",
+    "clock": "12h"
+  }
+}
